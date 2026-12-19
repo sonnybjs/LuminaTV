@@ -1,3 +1,16 @@
+## 本分支优化
+
+本仓库基于 [bytesmiracle/LuminaTV](https://github.com/bytesmiracle/LuminaTV)，收录以下两项改动。
+
+- **综艺分集标题与分类连播** · [上游 PR #3](https://github.com/bytesmiracle/LuminaTV/pull/3)
+  在详情页或播放器中选择「正片」，即可跳过加更、沉浸版和花絮。上下集、快捷键、预加载及自动连播都跟随分类。切回「全部」可查看完整列表。标题来自当前片源，分类按关键词识别，只有连续集数或缺少标题时沿用数字格。
+- **Windows 独立播放窗口跨屏拖动** · [上游 PR #2](https://github.com/bytesmiracle/LuminaTV/pull/2)
+  播放窗口可以从主屏拖到副屏，包括位于左侧的显示器。调整大小时使用窗口所在屏幕的可用区域。
+
+本分支提供源码。下方原项目的下载链接指向上游发布版本，是否包含这些改动请查看对应版本的更新说明。
+
+---
+
 <div align="center">
 
 <img src="public/icons/brand-logo.svg" alt="光影 · LuminaTV Logo" width="96" height="96" />
